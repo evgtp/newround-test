@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+   button:not(:disabled),
+   [role="button"]:not(:disabled),
+   .clickable {
+      cursor: pointer;
+   }
+
+   button:disabled {
+      cursor: not-allowed;
+      opacity: 0.6;
+   }
+}
+
+@layer components {
+   .btn-primary {
+      @apply px-4 py-2 bg-blue-600 text-white rounded-md font-medium transition-all duration-200 
+           hover:bg-blue-700 active:bg-blue-800 active:scale-95 disabled:opacity-50 
+           disabled:cursor-not-allowed disabled:active:scale-100;
+   }
+
+   .btn-secondary {
+      @apply px-4 py-2 bg-gray-200 text-gray-700 rounded-md font-medium transition-all duration-200 
+           hover:bg-gray-300 active:bg-gray-400 active:scale-95;
+   }
+
+   .btn-danger {
+      @apply px-4 py-2 bg-red-600 text-white rounded-md font-medium transition-all duration-200 
+           hover:bg-red-700 active:bg-red-800 active:scale-95;
+   }
+
+   .btn-success {
+      @apply px-4 py-2 bg-green-600 text-white rounded-md font-medium transition-all duration-200 
+           hover:bg-green-700 active:bg-green-800 active:scale-95;
+   }
+
+   .nav-link {
+      @apply text-blue-600 hover:text-blue-800 active:text-blue-900 
+           hover:underline transition-colors duration-200 cursor-pointer;
+   }
+
+   .user-item {
+      @apply w-full px-4 py-3 text-left hover:bg-gray-50 active:bg-gray-100 
+           transition-colors duration-200 cursor-pointer;
+   }
+
+   .tab-button {
+      @apply px-4 py-2 rounded-md font-medium transition-all duration-200 
+           active:scale-95 cursor-pointer;
+   }
+
+   .tab-button-active {
+      @apply bg-blue-600 text-white hover:bg-blue-700 active:bg-blue-800;
+   }
+
+   .tab-button-inactive {
+      @apply bg-gray-200 text-gray-700 hover:bg-gray-300 active:bg-gray-400;
+   }
+
+   .post-card {
+      @apply bg-white p-4 rounded-lg shadow border border-gray-200 
+           hover:shadow-md transition-shadow duration-200;
+   }
+
+   .like-button {
+      @apply flex items-center gap-1 px-3 py-1 rounded-md transition-all duration-200 
+           active:scale-95 cursor-pointer;
+   }
+
+   .like-button-active {
+      @apply text-red-600 hover:text-red-700;
+   }
+
+   .like-button-inactive {
+      @apply text-gray-600 hover:text-red-600;
+   }
+
+   .like-icon {
+      @apply w-5 h-5 transition-all duration-200;
+   }
+
+   .like-icon-active {
+      @apply fill-current;
+   }
+
+   .like-icon-inactive {
+      @apply stroke-current fill-transparent;
+   }
+}
